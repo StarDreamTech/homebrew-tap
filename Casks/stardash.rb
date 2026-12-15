@@ -1,6 +1,6 @@
 cask "stardash" do
-  version "0.4.0"
-  sha256 "16f3187e1ee7c013af7835860fe66cca3090ceb8b76ed0aa99702c1c06cf6675"
+  version "0.4.1"
+  sha256 "0b99a6c1bf65ffbbf2e012d813748eec400e7c79c386b7c1cc222114cae1a713"
 
   url "https://github.com/StarDreamTech/StarDash/releases/download/v#{version}/StarDash-#{version}-macos-arm64.zip"
   name "StarDash"
