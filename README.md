@@ -105,7 +105,7 @@ open -a StarDash
 
 ## 星藏 StarFolio
 
-[星藏 0.3.0](https://github.com/StarDreamTech/StarFolio/releases/tag/v0.3.0) 在本机归档文章、论坛讨论、X 博主的公开帖子与可见回复。支持 Apple Silicon Mac 和 macOS 12 及以上。安装包含星藏桌面端和 `folio` 命令行。使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受系统拦截。
+[星藏 0.3.1](https://github.com/StarDreamTech/StarFolio/releases/tag/v0.3.1) 在本机归档文章、论坛讨论、X 博主的公开帖子与可见回复。支持 Apple Silicon Mac 和 macOS 12 及以上。安装包含星藏桌面端和 `folio` 命令行。使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受系统拦截。
 
 ```sh
 brew install --cask stardreamtech/tap/starfolio
