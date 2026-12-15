@@ -85,3 +85,18 @@ brew trust --cask stardreamtech/tap/starvault
 桌面 Cask 同时依赖 CLI 和 Python，应用内置后端代码与星匣图标。应用为 ad-hoc 签名，尚未 Apple 公证；安装说明以 [v0.1.3 Release](https://github.com/StarDreamTech/starvault/releases/tag/v0.1.3) 为准。卸载不删除聊天备份、图片或 Skill；软件代码仓库与用户的私有聊天备份仓库独立。已有手动安装的 `StarVault.app` 时，先保留副本并移出安装位置，再交给 Homebrew 管理。
 
 星匣 0.1.3 将设置分类移到左侧，右侧内容独立滚动；“分享软件”提供中英文文案与六张产品介绍图，可复制文案/图片或保存 PNG。素材为固定原创示例，与本地聊天档案独立。
+
+## 星盘 StarDash
+
+[星盘 0.4.0](https://github.com/StarDreamTech/StarDash/releases/tag/v0.4.0) 在 Mac 屏幕顶部显示 CPU、内存、网速和电池状态，支持定时防休眠和一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
+
+> 本版使用临时签名（ad-hoc），没有 Developer ID 签名，未经 Apple 公证。macOS 可能阻止首次启动。若已手动安装，请先退出星盘并保留旧版备份，避免强制覆盖。
+
+```sh
+brew install --cask stardreamtech/tap/stardash
+open -a StarDash
+```
+
+若提示未信任，请先核对 [Cask](Casks/stardash.rb)，确认后运行 `brew trust --cask stardreamtech/tap/stardash` 再安装。首次运行快捷命令时，macOS 可能请求允许星盘控制“终端”。
+
+退出星盘后，运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/stardash` 升级。运行 `brew uninstall --cask stardreamtech/tap/stardash` 卸载，保留偏好设置和快捷命令。更多用法见[项目说明](https://github.com/StarDreamTech/StarDash)。
