@@ -102,3 +102,16 @@ open -a StarDash
 星盘默认在启动时和运行期间每 24 小时检查一次更新，发现新版时灵动岛显示红点，点击面板里的更新按钮即可升级并重启。可在“更多”中关闭自动检查。
 
 退出星盘后，运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/stardash` 升级。运行 `brew uninstall --cask stardreamtech/tap/stardash` 卸载，保留偏好设置和快捷命令。更多用法见[项目说明](https://github.com/StarDreamTech/StarDash)。
+
+## 星藏 StarFolio
+
+[星藏 0.3.0](https://github.com/StarDreamTech/StarFolio/releases/tag/v0.3.0) 在本机归档文章、论坛讨论、X 博主的公开帖子与可见回复。支持 Apple Silicon Mac 和 macOS 12 及以上。安装包含星藏桌面端和 `folio` 命令行。使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受系统拦截。
+
+```sh
+brew install --cask stardreamtech/tap/starfolio
+open -a StarFolio
+```
+
+若提示未信任，核对 [Cask](Casks/starfolio.rb) 后可运行 `brew trust --cask stardreamtech/tap/starfolio` 再安装。已有手动安装时请先退出并备份旧应用及书架，将旧应用移出安装位置。
+
+在设置中可检查更新，发现新版后点击「更新并重启」。自动检查默认关闭。也可退出星藏后运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starfolio`。普通卸载 `brew uninstall --cask stardreamtech/tap/starfolio` 保留书架。
