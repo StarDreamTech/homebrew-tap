@@ -1,6 +1,6 @@
 cask "starfolio" do
-  version "0.5.0"
-  sha256 "9ad947e9c0c23a04e92fca1fb137b7ef9189b7b6d5d69a21b953ecd8f11e849f"
+  version "0.6.0"
+  sha256 "0d9366f4f2675a945e48aac6eb44ffebfb162f3dfa78ab15788d9ebec29a2acb"
 
   url "https://github.com/StarDreamTech/StarFolio/releases/download/v#{version}/StarFolio-#{version}-macos-arm64.zip"
   name "StarFolio"
