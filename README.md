@@ -105,7 +105,7 @@ open -a StarDash
 
 ## 星藏 StarFolio
 
-[星藏 0.6.1](https://github.com/StarDreamTech/StarFolio/releases/tag/v0.6.1) 在本机归档文章、论坛讨论、X 博主的公开帖子与可见回复。支持一键粘贴链接入队、收藏链接、导入本地媒体封面，按 X、抖音、知乎、B 站图标与文件夹组合筛选。支持 Apple Silicon Mac 和 macOS 12 及以上。安装包含星藏桌面端和 `folio` 命令行。使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受系统拦截。
+[星藏 0.7.0](https://github.com/StarDreamTech/StarFolio/releases/tag/v0.7.0) 在本机归档文章、论坛讨论、X 博主的公开帖子与可见回复。粘贴 X 主页、@账号、单帖或文章链接即可加入同一队列。支持收藏链接、导入本地媒体封面，按 X、抖音、知乎、B 站图标与文件夹组合筛选。支持 Apple Silicon Mac 和 macOS 12 及以上。安装包含星藏桌面端和 `folio` 命令行。使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受系统拦截。
 
 ```sh
 brew install --cask stardreamtech/tap/starfolio
