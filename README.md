@@ -118,14 +118,14 @@ open -a StarFolio
 
 ## 星使 StarEnvoy
 
-[星使](https://github.com/StarDreamTech/StarEnvoy) 用于筛选 BOSS 直聘岗位和管理沟通记录。支持 Apple Silicon Mac，应用采用临时签名，未经 Apple 公证，系统可能拦截首次启动。请先核对[发行说明](https://github.com/StarDreamTech/StarEnvoy/releases/latest)。
+[星使](https://github.com/StarDreamTech/StarEnvoy) 用于筛选 BOSS 直聘岗位和管理沟通记录。支持 Apple Silicon Mac，应用采用临时签名，未经 Apple 公证，系统可能拦截首次启动。请先核对[发行说明](https://github.com/StarDreamTech/StarEnvoy/releases/latest)和 [Cask](Casks/starenvoy.rb)。下方命令仅信任并安装星使。
 
 ```sh
-brew install --cask stardreamtech/tap/starenvoy
+brew trust --cask stardreamtech/tap/starenvoy && brew install --cask stardreamtech/tap/starenvoy
 open -a StarEnvoy
 ```
 
-如提示安装源未受信任，请先核对 [Cask](Casks/starenvoy.rb)，再执行 `brew trust --cask stardreamtech/tap/starenvoy` 并重新安装。退出星使后可运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starenvoy`。使用日常 Chrome 的用户可在星使里点「安装扩展」找到内置扩展，升级后打开新版并在 Chrome 重新加载扩展。卸载 `brew uninstall --cask stardreamtech/tap/starenvoy` 会保留用户数据。
+旧版 Homebrew 若不支持 `trust`，可单独执行 `brew install --cask stardreamtech/tap/starenvoy`。退出星使后可运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starenvoy`。使用日常 Chrome 的用户可在星使里点「安装扩展」找到内置扩展，升级后打开新版并在 Chrome 重新加载扩展。卸载 `brew uninstall --cask stardreamtech/tap/starenvoy` 会保留用户数据。
 
 Windows 用户可直接[下载最新版 x64 安装程序](https://github.com/StarDreamTech/StarEnvoy/releases/latest/download/StarEnvoy-Windows-x64-setup.exe)。
 
