@@ -115,3 +115,13 @@ open -a StarFolio
 若提示未信任，核对 [Cask](Casks/starfolio.rb) 后可运行 `brew trust --cask stardreamtech/tap/starfolio` 再安装。已有手动安装时请先退出并备份旧应用及书架，将旧应用移出安装位置。
 
 在设置中可检查更新，发现新版后点击「更新并重启」。自动检查默认关闭。也可退出星藏后运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starfolio`。普通卸载 `brew uninstall --cask stardreamtech/tap/starfolio` 保留书架。
+
+## 星相 Pro
+
+`stardreamtech/tap/starpersona-pro` 管理 Apple Silicon Mac 上的 `StarPersona Pro.app`。安装和升级需要本机已安装 GitHub CLI，并登录可访问 Pro 私有发行包的账号。Cask 通过 GitHub CLI 下载并由 Homebrew 验证 SHA-256。
+
+```sh
+brew install --cask stardreamtech/tap/starpersona-pro
+```
+
+更新前关闭浏览器环境，在星相 Pro 的系统设置中点击「通过 Homebrew 更新星相 Pro」，完成后退出并重新打开应用。也可使用 `brew upgrade --cask stardreamtech/tap/starpersona-pro`。0.2.1 使用本地临时签名，未经 Apple 公证。
