@@ -124,4 +124,4 @@ open -a StarFolio
 brew install --cask stardreamtech/tap/starpersona-pro
 ```
 
-更新前关闭浏览器环境，在星相 Pro 的系统设置中点击「通过 Homebrew 更新星相 Pro」，完成后退出并重新打开应用。也可使用 `brew upgrade --cask stardreamtech/tap/starpersona-pro`。0.2.3 使用本地临时签名，未经 Apple 公证。
+更新前关闭浏览器环境，在星相 Pro 的系统设置中点击「通过 Homebrew 更新星相 Pro」，完成后退出并重新打开应用。也可使用 `brew upgrade --cask stardreamtech/tap/starpersona-pro`。0.2.4 使用本地临时签名，未经 Apple 公证。
