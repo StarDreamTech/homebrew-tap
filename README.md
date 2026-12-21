@@ -116,6 +116,19 @@ open -a StarFolio
 
 在设置中可检查更新，发现新版后点击「更新并重启」。自动检查默认关闭。也可退出星藏后运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starfolio`。普通卸载 `brew uninstall --cask stardreamtech/tap/starfolio` 保留书架。
 
+## 星使 StarEnvoy
+
+[星使](https://github.com/StarDreamTech/StarEnvoy) 用于筛选 BOSS 直聘岗位和管理沟通记录。支持 Apple Silicon Mac，应用采用临时签名，未经 Apple 公证，系统可能拦截首次启动。请先核对[发行说明](https://github.com/StarDreamTech/StarEnvoy/releases/latest)。
+
+```sh
+brew install --cask stardreamtech/tap/starenvoy
+open -a StarEnvoy
+```
+
+如提示安装源未受信任，请先核对 [Cask](Casks/starenvoy.rb)，再执行 `brew trust --cask stardreamtech/tap/starenvoy` 并重新安装。退出星使后可运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/starenvoy`。使用日常 Chrome 的用户可在星使里点「安装扩展」找到内置扩展，升级后打开新版并在 Chrome 重新加载扩展。卸载 `brew uninstall --cask stardreamtech/tap/starenvoy` 会保留用户数据。
+
+Windows 用户可直接[下载最新版 x64 安装程序](https://github.com/StarDreamTech/StarEnvoy/releases/latest/download/StarEnvoy-Windows-x64-setup.exe)。
+
 ## 星相 Pro
 
 `stardreamtech/tap/starpersona-pro` 管理 Apple Silicon Mac 上的 `StarPersona Pro.app`。安装和升级需要本机已安装 GitHub CLI，并登录可访问 Pro 私有发行包的账号。Cask 通过 GitHub CLI 下载并由 Homebrew 验证 SHA-256。
