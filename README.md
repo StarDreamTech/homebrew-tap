@@ -138,3 +138,20 @@ brew install --cask stardreamtech/tap/starpersona-pro
 ```
 
 更新前关闭浏览器环境，在星相 Pro 的系统设置中点击「通过 Homebrew 更新星相 Pro」，完成后退出并重新打开应用。也可使用 `brew upgrade --cask stardreamtech/tap/starpersona-pro`。0.2.5 使用本地临时签名，未经 Apple 公证。
+
+## 星梦启航新标签页
+
+适用于 macOS 上的 Chrome 和 Edge。[GitHub 下载及发行说明](https://github.com/StarDreamTech/stardream-newtab-releases/releases/latest)
+
+```sh
+brew install --cask stardreamtech/tap/stardream-newtab
+```
+
+在浏览器打开 `chrome://extensions` 或 `edge://extensions`，启用开发者模式，选择「加载已解压的扩展程序」。按 Command + Shift + G，输入 `~/Library/Application Support/StarDream NewTab` 并选中该文件夹。
+
+```sh
+brew update
+brew upgrade --cask stardreamtech/tap/stardream-newtab
+```
+
+升级后在浏览器扩展管理页点击「重新加载」。已使用手动解压版的用户若要保留本地收藏，建议仍在原路径覆盖更新。
