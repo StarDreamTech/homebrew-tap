@@ -144,8 +144,11 @@ brew install --cask stardreamtech/tap/starpersona-pro
 适用于 macOS 上的 Chrome 和 Edge。[GitHub 下载及发行说明](https://github.com/StarDreamTech/stardream-newtab-releases/releases/latest)
 
 ```sh
+brew trust --cask stardreamtech/tap/stardream-newtab
 brew install --cask stardreamtech/tap/stardream-newtab
 ```
+
+旧版 Homebrew 如无 `trust` 命令，直接执行第二行即可。
 
 在浏览器打开 `chrome://extensions` 或 `edge://extensions`，启用开发者模式，选择「加载已解压的扩展程序」。按 Command + Shift + G，输入 `~/Library/Application Support/StarDream NewTab` 并选中该文件夹。
 
