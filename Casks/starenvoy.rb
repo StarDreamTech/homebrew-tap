@@ -1,6 +1,6 @@
 cask "starenvoy" do
-  version "2.5.1"
-  sha256 "968af105ce258e29c817898d5c21051ab8678b7211d6b2130c82bfbbbd9a9786"
+  version "2.5.2"
+  sha256 "2dce396847884b5b15ba60c2be7ba0d602dac43eb95e54d62e7bdf61613ecf72"
 
   url "https://github.com/StarDreamTech/StarEnvoy/releases/download/v#{version}/StarEnvoy-macOS-arm64.zip"
   name "StarEnvoy"
