@@ -129,6 +129,8 @@ open -a StarEnvoy
 
 Windows 用户可直接[下载最新版 x64 安装程序](https://github.com/StarDreamTech/StarEnvoy/releases/latest/download/StarEnvoy-Windows-x64-setup.exe)。
 
+从 2.6 起，安装后可运行 `starenvoy guide` 查看指南，`starenvoy mcp config` 生成 AI 客户端配置，`starenvoy data paths` 定位日志和岗位。在星使底部的「AI 助手」可以安装 Skill。详见[使用说明](https://github.com/StarDreamTech/StarEnvoy#让-ai-帮你填条件和复盘)。
+
 ## 星相 Pro
 
 `stardreamtech/tap/starpersona-pro` 管理 Apple Silicon Mac 上的 `StarPersona Pro.app`。安装和升级需要本机已安装 GitHub CLI，并登录可访问 Pro 私有发行包的账号。Cask 通过 GitHub CLI 下载并由 Homebrew 验证 SHA-256。

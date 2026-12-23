@@ -1,6 +1,6 @@
 cask "starenvoy" do
-  version "2.5.4"
-  sha256 "f9919e80f870eb6b3a445dd35b35a761b15f13a043c6b7a2ffc70ec46a82bf43"
+  version "2.6.0"
+  sha256 "7692662d58f4cb8e307ca58234d11bc9ad0b029fce722999cc70cb0b32ac0d48"
 
   url "https://github.com/StarDreamTech/StarEnvoy/releases/download/v#{version}/StarEnvoy-macOS-arm64.zip"
   name "StarEnvoy"
@@ -12,6 +12,7 @@ cask "starenvoy" do
   depends_on :macos
 
   app "StarEnvoy.app"
+  binary "#{appdir}/StarEnvoy.app/Contents/MacOS/starenvoy"
 
   caveats <<~EOS
     StarEnvoy is ad-hoc signed and has not been notarized by Apple.
