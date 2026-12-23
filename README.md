@@ -129,7 +129,7 @@ open -a StarEnvoy
 
 Windows 用户可直接[下载最新版 x64 安装程序](https://github.com/StarDreamTech/StarEnvoy/releases/latest/download/StarEnvoy-Windows-x64-setup.exe)。
 
-从 2.6 起，安装后可运行 `starenvoy guide` 查看指南，`starenvoy mcp config` 生成 AI 客户端配置，`starenvoy data paths` 定位日志和岗位。在星使底部的「AI 助手」可以安装 Skill。详见[使用说明](https://github.com/StarDreamTech/StarEnvoy#让-ai-帮你填条件和复盘)。
+从 2.6 起，安装后可运行 `starenvoy guide` 查看指南，`starenvoy mcp config` 生成 AI 客户端配置，`starenvoy data paths` 定位日志和岗位。在星使底部的「AI 助手」可以复制投递复盘和简历定制提示词，也可以在「连接与数据」里安装 Skill。详见[使用说明](https://github.com/StarDreamTech/StarEnvoy#让-ai-帮你填条件和复盘)。
 
 ## 星相 Pro
 
