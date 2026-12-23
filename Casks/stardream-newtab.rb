@@ -1,6 +1,6 @@
 cask "stardream-newtab" do
-  version "1.5.0"
-  sha256 "45d32e909312e505c117b50706d25691707355c724089b8e103f3744e179e4c5"
+  version "1.5.1"
+  sha256 "0874df2f21a2f8cbfa8739924d0a51b100a484b6ec448d98389f6619b1bfca8b"
 
   url "https://github.com/StarDreamTech/stardream-newtab-releases/releases/download/v#{version}/stardream-newtab-macos.tar.gz"
   name "StarDream NewTab"
