@@ -1,6 +1,6 @@
 cask "starpersona-pro" do
-  version "0.2.7"
-  sha256 "45b8da3d3bcc74910b1eee6d506172efeb0226ebe4d0f0fef6dd97bb763a55ed"
+  version "0.2.8"
+  sha256 "0336a190ae7266d8c9ec656fd8da085e506e1e338e3bcda462ab6284aa43e1ef"
 
   # Let GitHub CLI authenticate private release downloads with its own login.
   private_release = Class.new(AbstractFileDownloadStrategy) do
