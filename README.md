@@ -88,7 +88,7 @@ brew trust --cask stardreamtech/tap/starvault
 
 ## 星盘 StarDash
 
-[星盘 0.4.1](https://github.com/StarDreamTech/StarDash/releases/tag/v0.4.1) 在 Mac 屏幕顶部显示 CPU、内存、网速和电池状态，支持定时防休眠和一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
+[星盘 0.5.0](https://github.com/StarDreamTech/StarDash/releases/tag/v0.5.0) 在灵动岛收起时显示 CPU 和磁盘占用进度条、实时上下行网速。宽度足够时还显示 20 秒走势。展开后可查看最近一分钟的网速曲线、内存、存储和电池状态，使用定时防休眠，或一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
 
 > 本版使用临时签名（ad-hoc），没有 Developer ID 签名，未经 Apple 公证。macOS 可能阻止首次启动。若已手动安装，请先退出星盘并保留旧版备份，避免强制覆盖。
 
