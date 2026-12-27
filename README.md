@@ -160,3 +160,17 @@ brew upgrade --cask stardreamtech/tap/stardream-newtab
 ```
 
 升级后在浏览器扩展管理页点击「重新加载」。已使用手动解压版的用户若要保留本地收藏，建议仍在原路径覆盖更新。
+
+## 星跃 StarJump
+
+悬停 Dock 图标预览应用窗口，点击卡片切换，支持快捷键选窗与分屏。[项目主页](https://github.com/StarDreamTech/StarJump) · [v0.2.0 发布说明](https://github.com/StarDreamTech/StarJump/releases/tag/v0.2.0)
+
+支持 macOS 14 及以上，安装包包含 Apple 芯片与 Intel 双架构。首次使用需要辅助功能权限，选择开启屏幕录制后才显示窗口缩略图。此版本使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受到系统拦截。
+
+```sh
+brew install --cask stardreamtech/tap/starjump
+brew upgrade --cask stardreamtech/tap/starjump
+brew uninstall --cask stardreamtech/tap/starjump
+```
+
+更新或卸载前先退出星跃。Cask 只管理 StarJump.app，保留用户偏好。
