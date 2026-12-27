@@ -88,7 +88,7 @@ brew trust --cask stardreamtech/tap/starvault
 
 ## 星盘 StarDash
 
-[星盘 0.5.1](https://github.com/StarDreamTech/StarDash/releases/tag/v0.5.1) 在灵动岛收起时显示 CPU 和磁盘占用进度条、实时上下行网速。宽度足够时还显示 20 秒走势。展开后可查看最近一分钟的网速曲线、内存、存储和电池状态，使用定时防休眠，或一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
+[星盘 0.5.2](https://github.com/StarDreamTech/StarDash/releases/tag/v0.5.2) 在灵动岛收起时显示 CPU 和磁盘占用进度条、实时上下行网速。宽度足够时还显示 20 秒走势。展开后可查看最近一分钟的网速曲线、内存、存储和电池状态，使用定时防休眠，或一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
 
 > 本版使用临时签名（ad-hoc），没有 Developer ID 签名，未经 Apple 公证。macOS 可能阻止首次启动。若已手动安装，请先退出星盘并保留旧版备份，避免强制覆盖。
 
@@ -101,7 +101,7 @@ open -a StarDash
 
 星盘默认在启动时和运行期间每 24 小时检查一次更新，发现新版时灵动岛显示红点，点击面板里的更新按钮即可升级并重启。可在“更多”中关闭自动检查。
 
-0.5.1 修复了应用内更新可能一直等待的问题。建议从旧版升级时先退出星盘，运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/stardash` 升级。运行 `brew uninstall --cask stardreamtech/tap/stardash` 卸载，保留偏好设置和快捷命令。更多用法见[项目说明](https://github.com/StarDreamTech/StarDash)。
+0.5.2 修复了灵动岛遮挡添加和编辑命令窗口的问题。也可先退出星盘，运行 `brew update` 和 `brew upgrade --cask stardreamtech/tap/stardash` 升级。运行 `brew uninstall --cask stardreamtech/tap/stardash` 卸载，保留偏好设置和快捷命令。更多用法见[项目说明](https://github.com/StarDreamTech/StarDash)。
 
 ## 星藏 StarFolio
 
