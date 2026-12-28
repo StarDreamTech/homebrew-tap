@@ -163,7 +163,7 @@ brew upgrade --cask stardreamtech/tap/stardream-newtab
 
 ## 星跃 StarJump
 
-悬停 Dock 图标预览应用窗口，点击卡片切换，支持快捷键选窗与分屏。[项目主页](https://github.com/StarDreamTech/StarJump) · [v0.2.1 发布说明](https://github.com/StarDreamTech/StarJump/releases/tag/v0.2.1)
+悬停 Dock 图标预览应用窗口，点击卡片切换，支持快捷键选窗与分屏。新版识别 Steam Helper 窗口，悬停期间会定时刷新画面。[项目主页](https://github.com/StarDreamTech/StarJump) · [v0.2.2 发布说明](https://github.com/StarDreamTech/StarJump/releases/tag/v0.2.2)
 
 支持 macOS 14 及以上，安装包包含 Apple 芯片与 Intel 双架构。首次使用需要辅助功能权限，选择开启屏幕录制后才显示窗口缩略图。此版本使用 ad-hoc 签名，未经 Apple 公证，首次启动可能受到系统拦截。
 
@@ -173,4 +173,4 @@ brew upgrade --cask stardreamtech/tap/starjump
 brew uninstall --cask stardreamtech/tap/starjump
 ```
 
-更新或卸载前先退出星跃。Cask 只管理 StarJump.app，保留用户偏好。若更新后辅助功能开关已打开却仍未生效，可在星跃设置中点「修复授权…」并按提示重新允许。星跃默认在 Dock 显示，可在设置中切回仅菜单栏模式。
+更新或卸载前先退出星跃。Cask 只管理 StarJump.app，保留用户偏好。若更新后系统开关已打开却仍未生效，可在星跃设置中按需点「修复授权…」或「修复录屏…」并按提示重新允许。星跃默认在 Dock 显示，可在设置中切回仅菜单栏模式。
