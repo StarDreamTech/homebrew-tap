@@ -1,6 +1,6 @@
 cask "starjump" do
-  version "0.2.0"
-  sha256 "963005e8d092274a631bc91ad7bc529230c7f35c665ac4ba32f94a266bd140f9"
+  version "0.2.1"
+  sha256 "2657dd2105e7a72c7fc94f788f40cbd77c722ccafbab67b5b6f0fbba27040a46"
 
   url "https://github.com/StarDreamTech/StarJump/releases/download/v#{version}/StarJump-#{version}-macos-universal.zip"
   name "StarJump"
@@ -14,6 +14,7 @@ cask "starjump" do
 
   caveats <<~EOS
     StarJump requires Accessibility access to switch windows.
+    If access stops working after an upgrade, use 修复授权 in StarJump settings.
     Screen Recording is optional for thumbnails.
     This build is ad-hoc signed and has not been notarized by Apple.
     macOS may block the first launch. Review the release notes before installing.
