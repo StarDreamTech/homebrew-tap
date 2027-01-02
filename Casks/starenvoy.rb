@@ -1,11 +1,11 @@
 cask "starenvoy" do
-  version "2.6.1"
-  sha256 "40f0aac82b6704e08d80e89fbb6303f6c07604201ad6a9cea5f8bb6d7878ac96"
+  version "2.11.0"
+  sha256 "179b63362595ca41baafd8ebda9a84641ec80ef3e95ef693b4f343bb163d9ea7"
 
   url "https://github.com/StarDreamTech/StarEnvoy/releases/download/v#{version}/StarEnvoy-macOS-arm64.zip"
   name "StarEnvoy"
   name "星使"
-  desc "Desktop assistant for filtering job listings on BOSS Zhipin"
+  desc "Desktop assistant for filtering jobs on BOSS Zhipin and Yupao"
   homepage "https://github.com/StarDreamTech/StarEnvoy"
 
   depends_on arch: :arm64

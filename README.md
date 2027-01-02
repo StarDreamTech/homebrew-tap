@@ -118,7 +118,7 @@ open -a StarFolio
 
 ## 星使 StarEnvoy
 
-[星使](https://github.com/StarDreamTech/StarEnvoy) 用于筛选 BOSS 直聘岗位和管理沟通记录。支持 Apple Silicon Mac，应用采用临时签名，未经 Apple 公证，系统可能拦截首次启动。请先核对[发行说明](https://github.com/StarDreamTech/StarEnvoy/releases/latest)和 [Cask](Casks/starenvoy.rb)。下方命令仅信任并安装星使。
+[星使](https://github.com/StarDreamTech/StarEnvoy) 用于筛选 BOSS 直聘和鱼泡直聘的岗位、管理沟通记录。两个平台可独立开关，BOSS 支持关键词搜索和网页推荐。支持 Apple Silicon Mac，应用采用临时签名，未经 Apple 公证，系统可能拦截首次启动。请先核对[发行说明](https://github.com/StarDreamTech/StarEnvoy/releases/latest)和 [Cask](Casks/starenvoy.rb)。下方命令仅信任并安装星使。
 
 ```sh
 brew trust --cask stardreamtech/tap/starenvoy && brew install --cask stardreamtech/tap/starenvoy
