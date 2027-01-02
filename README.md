@@ -88,7 +88,7 @@ brew trust --cask stardreamtech/tap/starvault
 
 ## 星盘 StarDash
 
-[星盘 0.6.1](https://github.com/StarDreamTech/StarDash/releases/tag/v0.6.1) 在灵动岛收起时显示 CPU 和磁盘占用进度条、实时上下行网速。宽度足够时还显示 20 秒走势。展开后可查看最近一分钟的网速曲线、内存、存储和电池状态，使用定时防休眠，或一键新开终端运行命令。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
+[星盘 0.7.0](https://github.com/StarDreamTech/StarDash/releases/tag/v0.7.0) 在灵动岛收起时显示 CPU 和磁盘占用进度条、实时上下行网速。宽度足够时还显示 20 秒走势。展开后可查看最近一分钟的网速曲线、内存、存储和电池状态，使用定时防休眠，或一键新开终端运行命令。新增菜单栏收纳，可从面板图标旁打开标准菜单。需辅助功能授权。收起原图标仅在兼容的 macOS 27.0 至 27.3 上提供，可能影响通知中心，可单独关闭。安装包含应用和 `stardash` CLI，适用于 **Apple Silicon Mac，macOS 13 及以上**。
 
 > 本版使用临时签名（ad-hoc），没有 Developer ID 签名，未经 Apple 公证。macOS 可能阻止首次启动。若已手动安装，请先退出星盘并保留旧版备份，避免强制覆盖。
 
